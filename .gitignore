@@ -1,0 +1,31 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Node dependencies
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Git
+.git/
+
+# AWS credentials
+.aws/
+*.pem
+
+backend/chroma_db/
