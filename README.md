@@ -1,8 +1,8 @@
-\# TripMate AI – Multi-Agent Travel Planning Assistant
+# TripMate AI – Multi-Agent Travel Planning Assistant
 
 
 
-\## Project Overview
+## Project Overview
 
 
 
@@ -14,7 +14,7 @@ The application uses AI agents to coordinate different travel-planning tasks and
 
 
 
-\## Key Features
+## Key Features
 
 
 
